@@ -1,3 +1,5 @@
-# portfolio again
+# Lubo Labao — Portfolio
 
-https://draco-go-89.github.io/lubo/
+Personal website of **Dhrubo Basumatary (Lubo Labao)**, showcasing web projects, the Alarm App, and experiments.
+
+**Live site:** [lubolabao.vercel.app](https://lubolabao.vercel.app/)
